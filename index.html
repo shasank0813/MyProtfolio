@@ -8,7 +8,7 @@
 </head>
 
 <body>
-    <em>
+    <header>
         <h1>welcome to my portfolio</h1>
         <a href="">
             <button>
@@ -26,64 +26,90 @@
             <button>
                 contact me
             </button></a>
-        <h1> shasankThupakula</h1>
-        <img src="image1.png" alt="my image" width="100px" height="100px">
-        <p>I am a web developer.with experience in HTML, CSS, and JavaScript.</p>
-        <p>I have a strong passion for creating visually appealing and user-friendly websites.<br> i learn
-            continuously
-            to improve my skills.</p>
-    </em>
-    <h1>MY SKILLS</h1>
-    <ol>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>python</li>
+    </header>
+    <main>
+        <section id="about">
+            <em>
 
-    </ol>
-    <h1>Contact me</h1>
-    <form action="">
-        <label for="username">UserName:</label>
-        <input type="text" id="username" name="username" placeholder="Enter username"><br><br>
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email" placeholder="Enter email" required><br><br>
-        <label for="Phone number">Phone Number:</label>
-        <input type="tel" maxlength="10" oninput="this.value=this.value.replace(/[^0-9]/g,'')" id="Phone number"
-            name="Phone number" placeholder="Enter phone number" required><br><br>
-        <label for="passsword">password:</label>
-        <input type="password" id="password" name="password" placeholder="Enter password" required><br><br>
-        <label for="gender">Gender:</label><br>
-        <input type="radio" id="male" name="gender" value="male">
-        <label for="male"> Male</label><br>
-        <input type="radio" id="female" name="gender" value="female">
-        <label for="female"> Female</label><br>
-        <input type="radio" id="other" name="gender" value="other">
-        <label for="other"> Other</label><br><br>
-        <label for="Programming language">Programming Language:</label><br>
-        <input type="checkbox" id="html" name="Programming language" value="html">
-        <label for="html"> HTML</label><br>
-        <input type="checkbox" id="css" name="Programming language" value="css">
-        <label for="css"> CSS</label><br>
-        <input type="checkbox" id="javascript" name="Programming language" value="javascript">
-        <label for="javascript"> JavaScript</label><br>
-        <input type="checkbox" id="python" name="Programming language" value="python">
-        <label for="python"> Python</label><br><br>
-        <label for="bio">bio:</label><br>
-        <textarea id="bio" name="bio" rows="9" cols="90" placeholder="Enter your bio here"></textarea><br><br>
-        <button type="submit">Submit</button>
-        <button type="reset">Reset</button><br><br>
-        <label for="products">Choose a product:</label>
-        <select id="products" name="products">
-            <option value="product1">Product 1</option>
-            <option value="product2">Product 2</option>
-            <option value="product3">Product 3</option>
-        </select>
+                <h1> shasankThupakula</h1>
+                <img src="image1.png" alt="my image" width="100px" height="100px">
+                <p>I am a web developer.with experience in HTML, CSS, and JavaScript.</p>
+                <p>I have a strong passion for creating visually appealing and user-friendly websites.<br> i learn
+                    continuously
+                    to improve my skills.</p>
+            </em>
+
+        </section>
+        <section id="projects">
+            <h1>MY PROJECTS</h1>
+            <table border="1">
+                <tr>
+                    <th>Project Name</th>
+                    <th>Description</th>
+
+                </tr>
+                <tr>
+                    <td>Portfolio Website</td>
+                    <td>A personal portfolio website showcasing my skills and projects.</td>
+
+                </tr>
+                <tr>
+                    <td>Python Project</td>
+                    <td>A simple Python application demonstrating basic programming concepts.</td>
+                </tr>
+            </table>
+
+        </section>
+        <section id="skills">
+            <h1>MY SKILLS</h1>
+            <ol>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>python</li>
+
+            </ol>
+
+        </section>
+        <section id="contact me">
+            <h1>Contact me</h1>
+
+            <form action="">
+                <label for="username">UserName:</label>
+                <input type="text" id="username" name="username" placeholder="Enter username"><br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter email" required><br><br>
+                <label for="Phone number">Phone Number:</label>
+                <input type="tel" maxlength="10" oninput="this.value=this.value.replace(/[^0-9]/g,'')" id="Phone number"
+                    name="Phone number" placeholder="Enter phone number" required><br><br>
+                <label for="passsword">password:</label>
+                <input type="password" id="password" name="password" placeholder="Enter password" required><br><br>
+                <label for="gender">Gender:</label><br>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male"> Male</label><br>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female"> Female</label><br>
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other"> Other</label><br><br>
+                <label for="Programming language">Programming Language:</label><br>
+                <input type="checkbox" id="html" name="Programming language" value="html">
+                <label for="html"> HTML</label><br>
+                <input type="checkbox" id="css" name="Programming language" value="css">
+                <label for="css"> CSS</label><br>
+                <input type="checkbox" id="javascript" name="Programming language" value="javascript">
+                <label for="javascript"> JavaScript</label><br>
+                <input type="checkbox" id="python" name="Programming language" value="python">
+                <label for="python"> Python</label><br><br>
+                <label for="bio">bio:</label><br>
+                <textarea id="bio" name="bio" rows="9" cols="90" placeholder="Enter your bio here"></textarea><br><br>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button><br><br>
+            </form>
 
 
-
-
-    </form>
-
-
-</html>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
 </body>
